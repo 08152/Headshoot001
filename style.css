@@ -1,0 +1,13 @@
+body {
+  background: #111;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+#cube {
+  width: 100px;
+  height: 100px;
+  background: red;
+  margin: auto;
+}
